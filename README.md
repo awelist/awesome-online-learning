@@ -60,6 +60,7 @@ Platforms and tools for learning new languages online.
 - [Duolingo](https://www.duolingo.com/) — Gamified language learning platform.
 - [Babbel](https://www.babbel.com/) — Subscription-based language learning platform.
 - [italki](https://www.italki.com/) — Platform connecting learners with language tutors.
+- [JLPT Read](https://jlptread.com/) — Free JLPT N5–N1 Japanese graded reading platform with toggleable furigana, audio narration, kanji stroke animations, printable PDF worksheets, and kana typing practice.
 
 ## Technical & Developer Learning
 
