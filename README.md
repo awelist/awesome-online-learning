@@ -60,6 +60,7 @@ Platforms and tools for learning new languages online.
 - [Duolingo](https://www.duolingo.com/) — Gamified language learning platform.
 - [Babbel](https://www.babbel.com/) — Subscription-based language learning platform.
 - [italki](https://www.italki.com/) — Platform connecting learners with language tutors.
+- [Parle French Speaking Practice](https://getparle.app/french-speaking-course/) — Free A0–A2 web course with model dialogues, phrase audio, and prompts for practising replies aloud.
 
 ## Technical & Developer Learning
 
