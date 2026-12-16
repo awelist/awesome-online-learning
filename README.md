@@ -61,6 +61,7 @@ Platforms and tools for learning new languages online.
 - [Duolingo](https://www.duolingo.com/) — Gamified language learning platform.
 - [Babbel](https://www.babbel.com/) — Subscription-based language learning platform.
 - [italki](https://www.italki.com/) — Platform connecting learners with language tutors.
+- [BattleLingo](https://battlelingo.com/) — Korean and English practice through real-time 1:1, 2:2 and 3:3 team battles across eight typing, listening, and grammar mini-games, with relay rounds and tournament brackets.
 
 ## Technical & Developer Learning
 
