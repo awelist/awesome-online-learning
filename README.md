@@ -60,6 +60,7 @@ Platforms and tools for learning new languages online.
 
 - [Duolingo](https://www.duolingo.com/) — Gamified language learning platform.
 - [Babbel](https://www.babbel.com/) — Subscription-based language learning platform.
+- [GhostTalk](https://www.ghosttalk.me/practice-english-with-strangers) — Free text-only chat with strangers for language practice in English, Spanish, Portuguese, and French, with no sign-up or camera (18+).
 - [italki](https://www.italki.com/) — Platform connecting learners with language tutors.
 
 ## Technical & Developer Learning
