@@ -24,6 +24,7 @@
 
 Platforms offering structured courses, certifications, and learning programs.
 
+- [Académie Lumière](https://kallok-code.github.io/libellule-eco/academie/) — French-language, self-paced online courses for Quebec professionals and the general public, with short lessons, quizzes and a certificate.
 - [Coursera](https://www.coursera.org/) — Online courses and certifications from universities and organizations.
 - [edX](https://www.edx.org/) — University-level courses and professional certificates.
 - [FutureLearn](https://www.futurelearn.com/) — Online courses from universities and institutions worldwide.
