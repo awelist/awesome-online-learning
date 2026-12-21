@@ -74,6 +74,7 @@ Platforms focused on programming, technology, and technical skills.
 
 Open-access platforms and resources for free learning materials.
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) — Free 15-language public health education platform offering 52 evidence-based medical quizzes across 28 specialties, 60 browser-private clinical calculators, and transparent public Methodology Centers.
 - [Khan Academy](https://www.khanacademy.org/) — Free educational platform covering a wide range of subjects.
 - [MIT OpenCourseWare](https://ocw.mit.edu/) — Free course materials from MIT.
 - [OpenLearn (Open University)](https://www.open.edu/openlearn/) — Free courses and educational resources.
