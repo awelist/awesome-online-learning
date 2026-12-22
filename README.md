@@ -77,6 +77,7 @@ Open-access platforms and resources for free learning materials.
 
 - [Khan Academy](https://www.khanacademy.org/) — Free educational platform covering a wide range of subjects.
 - [MIT OpenCourseWare](https://ocw.mit.edu/) — Free course materials from MIT.
+- [Name Tracing Generator](https://nametracing.org/) — Free printable name tracing worksheets with print or cursive letters, gray or dotted guides and PDF download.
 - [OpenLearn (Open University)](https://www.open.edu/openlearn/) — Free courses and educational resources.
 
 ## Related Awesome Lists
