@@ -78,6 +78,7 @@ Open-access platforms and resources for free learning materials.
 - [Khan Academy](https://www.khanacademy.org/) — Free educational platform covering a wide range of subjects.
 - [MIT OpenCourseWare](https://ocw.mit.edu/) — Free course materials from MIT.
 - [OpenLearn (Open University)](https://www.open.edu/openlearn/) — Free courses and educational resources.
+- [Sidechair](https://sidechair.io/courses/) — Free interactive 3D courses in physics, astronomy, chemistry, electronics and aerospace.
 
 ## Related Awesome Lists
 
