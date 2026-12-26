@@ -62,7 +62,7 @@ Platforms and tools for learning new languages online.
 - [Babbel](https://www.babbel.com/) — Subscription-based language learning platform.
 - [italki](https://www.italki.com/) — Platform connecting learners with language tutors.
 - [Parle French Speaking Practice](https://getparle.app/french-speaking-course/) — Free A0–A2 web course with model dialogues, phrase audio, and prompts for practising replies aloud.
-- - [Spelling Bee Answers Today](https://spellingbeeanswerstoday.com/solver/) — Free daily solver for the NYT Spelling Bee that offers hints without giving away answers, helping English learners grow their vocabulary, with no sign-up needed.
+ - [Spelling Bee Answers Today](https://spellingbeeanswerstoday.com/solver/) — Free daily solver for the NYT Spelling Bee that offers hints without giving away answers, helping English learners grow their vocabulary, with no sign-up needed.
 
 ## Technical & Developer Learning
 
