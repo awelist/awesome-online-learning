@@ -62,6 +62,7 @@ Platforms and tools for learning new languages online.
 - [Babbel](https://www.babbel.com/) — Subscription-based language learning platform.
 - [italki](https://www.italki.com/) — Platform connecting learners with language tutors.
 - [Parle French Speaking Practice](https://getparle.app/french-speaking-course/) — Free A0–A2 web course with model dialogues, phrase audio, and prompts for practising replies aloud.
+- [VibeWords](https://vibewords-app.pages.dev/) — Free offline flashcard app for iPhone and iPad for learning vocabulary in both directions with spaced repetition.
 
 ## Technical & Developer Learning
 
