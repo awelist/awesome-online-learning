@@ -28,6 +28,7 @@ Platforms offering structured courses, certifications, and learning programs.
 - [edX](https://www.edx.org/) — University-level courses and professional certificates.
 - [FutureLearn](https://www.futurelearn.com/) — Online courses from universities and institutions worldwide.
 - [Udemy](https://www.udemy.com/) — Marketplace for courses across a wide range of topics.
+- [Scivra](https://scivra.com) — 122 interactive 3D science labs (physics, chemistry, biology) for high-school students in the browser, 11 languages; 3 labs free without login, freemium ($7.99/mo).
 
 ## Course Creation Platforms
 
